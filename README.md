@@ -23,6 +23,12 @@ Als je **geen license** toevoegt, is je repo niet automatisch vrij te gebruiken.
 
 Een GitHub repo publiek maken betekent dus niet hetzelfde als open-source maken. Open-source wordt het pas duidelijk met een license.
 
+## Deze Repo Heeft Ook Officiele License Teksten
+
+GitHub toont normaal maar **een hoofdlicense** per repo. Deze gids zelf gebruikt MIT, maar bevat daarnaast volledige officiele license teksten als referentie in [`official-texts/`](official-texts/).
+
+Gebruik die teksten als startpunt wanneer je een `LICENSE` bestand voor je eigen repo wil maken.
+
 ## Populaire GitHub Licenses
 
 | License | Type | Commercieel gebruik | Moet broncode open blijven? | Patentclausule | Moeilijkheid |
@@ -94,6 +100,21 @@ GitHub herkent bekende licenses automatisch als je de officiele tekst gebruikt.
 - [`licenses/BSD.md`](licenses/BSD.md)
 - [`licenses/Unlicense-CC0.md`](licenses/Unlicense-CC0.md)
 - [`licenses/Proprietary.md`](licenses/Proprietary.md)
+
+## Officiele License Teksten
+
+- [`official-texts/mit.txt`](official-texts/mit.txt)
+- [`official-texts/apache-2.0.txt`](official-texts/apache-2.0.txt)
+- [`official-texts/gpl-3.0.txt`](official-texts/gpl-3.0.txt)
+- [`official-texts/agpl-3.0.txt`](official-texts/agpl-3.0.txt)
+- [`official-texts/lgpl-3.0.txt`](official-texts/lgpl-3.0.txt)
+- [`official-texts/mpl-2.0.txt`](official-texts/mpl-2.0.txt)
+- [`official-texts/bsd-2-clause.txt`](official-texts/bsd-2-clause.txt)
+- [`official-texts/bsd-3-clause.txt`](official-texts/bsd-3-clause.txt)
+- [`official-texts/epl-2.0.txt`](official-texts/epl-2.0.txt)
+- [`official-texts/bsl-1.0.txt`](official-texts/bsl-1.0.txt)
+- [`official-texts/unlicense.txt`](official-texts/unlicense.txt)
+- [`official-texts/cc0-1.0.txt`](official-texts/cc0-1.0.txt)
 
 ## Mijn Standaardadvies
 
